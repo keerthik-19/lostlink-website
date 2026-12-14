@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LostLink — AI Lost &amp; Found Matcher</title>
+  <meta name="description" content="LostLink is a multimodal AI lost-and-found mobile app built for DTSC-870 by Keerthi Kapavarapu and Sri Varshini Priya Bitla." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= Navigation ================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+            <rect x="13" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+          </svg>
+        </span>
+        <span>LostLink</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#screens">App Screens</a>
+        <a href="#tech-stack">Tech Stack</a>
+        <a href="#team">Contributions</a>
+      </nav>
+
+      <a class="nav-cta" href="https://github.com/keerthik-19/LostLink" target="_blank" rel="noopener noreferrer">
+        GitHub Repo
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= Hero ================= -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">DTSC-870 Capstone Project</div>
+        <h1>Lost things.<br /><span>Linked people.</span></h1>
+        <p class="hero-lead">
+          LostLink is a cross-platform mobile app powered by multimodal AI that matches lost and found items using
+          descriptions, photos, GPS &amp; NYC transit routes, timestamps, and optional serial numbers.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#screens" class="btn-primary">
+            Explore the App <span aria-hidden="true">→</span>
+          </a>
+          <a href="#tech-stack" class="btn-secondary">
+            View Tech Stack
+          </a>
+        </div>
+
+        <div class="hero-metrics hero-metrics-3">
+          <div class="metric-chip">
+            <span class="metric-value">0.98 F1</span>
+            <span class="metric-label">Multimodal Match Accuracy</span>
+          </div>
+          <div class="metric-chip">
+            <span class="metric-value">5 Signals</span>
+            <span class="metric-label">Text, Image, GPS, Time &amp; Serial</span>
+          </div>
+          <div class="metric-chip">
+            <span class="metric-value">42 Live</span>
+            <span class="metric-label">NYC 311 Dataset Records</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-devices" aria-label="LostLink mobile app preview screenshots">
+        <div class="device-card device-left">
+          <img src="assets/screens/01_welcome.png" alt="LostLink Welcome Screen" />
+        </div>
+        <div class="device-card device-center">
+          <img src="assets/screens/06_home_map.png" alt="LostLink Interactive NYC Map" />
+        </div>
+        <div class="device-card device-right">
+          <img src="assets/screens/18_match_compare.png" alt="LostLink AI Match Breakdown" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= About the App ================= -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">About LostLink</span>
+        <h2>Smarter urban lost-and-found recovery</h2>
+        <p>
+          Traditional lost-and-found boards depend on exact keywords and manual searching. LostLink automatically scores
+          and explains potential matches across five real-world signals.
+        </p>
+      </div>
+
+      <div class="card-grid-3">
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z" />
+            </svg>
+          </div>
+          <h3>Multimodal AI Matching</h3>
+          <p>
+            Combines semantic text, photo similarity, location proximity, time alignment, and serial-number suffixes
+            through a trained Random Forest model—achieving 1.000 Top-1 retrieval on held-out test pairs.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="6" cy="19" r="3" />
+              <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+              <circle cx="18" cy="5" r="3" />
+            </svg>
+          </div>
+          <h3>Transit Corridor Awareness</h3>
+          <p>
+            When commuters lose an item on a subway or bus without knowing the exact stop, LostLink matches reports
+            along the shared MTA transit corridor rather than requiring identical GPS pins.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3>Explainable &amp; Private Recovery</h3>
+          <p>
+            Every match shows a transparent score breakdown, while claimant contact info and verification notes stay
+            masked from third parties until the owner verifies ownership.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Curated App Screens ================= -->
+  <section class="section-surface" id="screens">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">App Showcase</span>
+        <h2>Inside the LostLink mobile experience</h2>
+        <p>
+          Key screens captured from our live React Native &amp; Expo build connected to real NYC 311 data. Click any
+          thumbnail or tap the phone to zoom.
+        </p>
+      </div>
+
+      <div class="showcase-stage">
+        <div class="stage-phone-col">
+          <div class="phone-bezel" id="stagePhoneBezel" title="Click to enlarge screenshot">
+            <img id="stagePhoneImg" src="assets/screens/01_welcome.png" alt="LostLink App Screen" />
+          </div>
+          <div class="phone-controls">
+            <button type="button" class="icon-btn" id="prevScreenBtn" aria-label="Previous screen">←</button>
+            <span class="screen-counter" id="screenCounter">1 / 8</span>
+            <button type="button" class="icon-btn" id="nextScreenBtn" aria-label="Next screen">→</button>
+          </div>
+        </div>
+
+        <div class="stage-info-col">
+          <div class="screen-meta-card">
+            <span class="screen-flow-pill" id="stageFlowPill">Onboarding</span>
+            <h3 id="stageTitle">Welcome Screen</h3>
+            <p id="stageDesc"></p>
+          </div>
+
+          <div>
+            <div class="thumb-strip-label">Select a screen</div>
+            <div class="thumb-grid" id="thumbGrid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Tech Stack ================= -->
+  <section class="section-dark" id="tech-stack">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Technology Stack</span>
+        <h2>Full-stack mobile &amp; AI architecture</h2>
+        <p>
+          Built as a decoupled mobile client, Python REST API, relational database, and dual-mode machine learning
+          pipeline—launched together via a single unified command.
+        </p>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-card stack-card-dark">
+          <h3>Mobile Frontend</h3>
+          <div class="tag-cloud">
+            <span class="tech-pill tech-pill-dark">React Native</span>
+            <span class="tech-pill tech-pill-dark">Expo (iOS &amp; Android)</span>
+            <span class="tech-pill tech-pill-dark">TypeScript</span>
+            <span class="tech-pill tech-pill-dark">React Navigation</span>
+            <span class="tech-pill tech-pill-dark">expo-location</span>
+            <span class="tech-pill tech-pill-dark">expo-image-picker</span>
+          </div>
+        </div>
+
+        <div class="stack-card stack-card-dark">
+          <h3>Backend &amp; Security</h3>
+          <div class="tag-cloud">
+            <span class="tech-pill tech-pill-dark">Python &amp; FastAPI</span>
+            <span class="tech-pill tech-pill-dark">SQLAlchemy ORM</span>
+            <span class="tech-pill tech-pill-dark">SQLite / PostgreSQL-ready</span>
+            <span class="tech-pill tech-pill-dark">Argon2 Hashing</span>
+            <span class="tech-pill tech-pill-dark">HS256 JWT Auth</span>
+          </div>
+        </div>
+
+        <div class="stack-card stack-card-dark">
+          <h3>AI &amp; Matching Engine</h3>
+          <div class="tag-cloud">
+            <span class="tech-pill tech-pill-dark">Sentence-BERT / TF-IDF</span>
+            <span class="tech-pill tech-pill-dark">CLIP ViT-B/32 / 136-D Visual</span>
+            <span class="tech-pill tech-pill-dark">Random Forest (.joblib)</span>
+            <span class="tech-pill tech-pill-dark">Gradient Boosting</span>
+            <span class="tech-pill tech-pill-dark">Haversine + Route Boost</span>
+          </div>
+        </div>
+
+        <div class="stack-card stack-card-dark">
+          <h3>Data, Testing &amp; Tooling</h3>
+          <div class="tag-cloud">
+            <span class="tech-pill tech-pill-dark">NYC 311 Open Data</span>
+            <span class="tech-pill tech-pill-dark">240-Report Benchmark</span>
+            <span class="tech-pill tech-pill-dark">FastAPI TestClient</span>
+            <span class="tech-pill tech-pill-dark">Docker</span>
+            <span class="tech-pill tech-pill-dark">Unified run.js Launcher</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Team Contributions ================= -->
+  <section id="team">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">DTSC-870 Team</span>
+        <h2>Contributions</h2>
+        <p>
+          Collaborative engineering across mobile UI, backend APIs, multimodal machine learning, and live NYC data integration.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <article class="member-card">
+          <div class="member-head">
+            <div class="avatar" aria-hidden="true">KK</div>
+            <div>
+              <h3>Keerthi Kapavarapu</h3>
+              <div class="member-role">Frontend Architecture, UI/UX &amp; Full-Stack Integration</div>
+            </div>
+          </div>
+          <ul class="contrib-list">
+            <li>Built the cross-platform React Native &amp; Expo app, forest-green design system, and custom item icon UI.</li>
+            <li>Implemented onboarding, mandatory auth &amp; forgot-password flows, NYC Radar Map, Explore feed, 6-step Report Wizard with camera upload, Claims modal, and Profile/Custody screens.</li>
+            <li>Created the unified single-command launcher (<span class="mono">run.js</span>) and connected frontend workflows with backend auth, photo storage, and self-claim protections.</li>
+          </ul>
+          <div class="member-tags">
+            <span class="tech-pill">React Native</span>
+            <span class="tech-pill">UI/UX System</span>
+            <span class="tech-pill">API Integration</span>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-head">
+            <div class="avatar" aria-hidden="true">SV</div>
+            <div>
+              <h3>Sri Varshini Priya Bitla</h3>
+              <div class="member-role">Backend Engineering, Multimodal AI &amp; Dataset Evaluation</div>
+            </div>
+          </div>
+          <ul class="contrib-list">
+            <li>Built the FastAPI &amp; SQLAlchemy REST backend, Argon2/JWT authentication, Docker setup, and automated integration tests.</li>
+            <li>Engineered the 5-signal multimodal matching engine (text, image, spatial/transit corridor, temporal decay, serial suffix) and deployed the trained Random Forest model.</li>
+            <li>Conducted the 10-model ablation study &amp; statistical evaluation, and integrated the live NYC 311 Open Data dataset and device GPS location services.</li>
+          </ul>
+          <div class="member-tags">
+            <span class="tech-pill">FastAPI &amp; SQL</span>
+            <span class="tech-pill">Multimodal AI</span>
+            <span class="tech-pill">NYC 311 &amp; Benchmarks</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Footer ================= -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="margin-bottom: 6px;">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+              <rect x="13" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+            </svg>
+          </span>
+          <span>LostLink</span>
+        </div>
+        <div class="footer-meta">
+          DTSC-870 Final Project · Keerthi Kapavarapu &amp; Sri Varshini Priya Bitla
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#screens">Screens</a>
+        <a href="#tech-stack">Tech Stack</a>
+        <a href="#team">Contributions</a>
+        <a href="https://github.com/keerthik-19/LostLink" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= Lightbox Modal ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged app screenshot">
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">×</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
