@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Documentation — LostLink | DTSC-870 Final Report</title>
-  <meta name="description" content="Full DTSC-870 Final Project Report and technical documentation for LostLink: AI Lost and Found Matcher." />
+  <title>Documentation — LostLink | DTSC-870 Reports</title>
+  <meta name="description" content="DTSC-870 Final Project Report and Project Proposal for LostLink: AI Lost and Found Matcher." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -52,71 +52,58 @@
   <section class="page-hero">
     <div class="container page-hero-inner">
       <div>
-        <div class="hero-badge">DTSC-870 Final Project Report · 17 Pages</div>
+        <div class="hero-badge" id="docBadge">DTSC-870 Final Project Report · 17 Pages</div>
         <h1>Project Documentation</h1>
-        <p>
-          Complete technical report covering system architecture, NYC Open Data 311 integration, five-signal multimodal
-          matching, competitive analysis, diagrams, ablation benchmarks, and automated testing.
+        <p id="docSubtitle">
+          Switch between the original DTSC-870 Project Proposal and the Final Project Report covering architecture,
+          NYC 311 data, multimodal matching, diagrams, and evaluation results.
         </p>
       </div>
 
       <div class="page-actions">
-        <a href="assets/docs/LostLink_Final_Report.pdf" download="LostLink_Final_Report.pdf" class="btn-primary">
+        <a id="heroDownloadBtn" href="assets/docs/LostLink_Final_Report.pdf" download="LostLink_Final_Report.pdf" class="btn-primary">
           Download PDF ↓
         </a>
-        <a href="assets/docs/LostLink_Final_Report.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+        <a id="heroOpenBtn" href="assets/docs/LostLink_Final_Report.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary">
           Open in New Tab ↗
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ================= Report Overview & Embedded PDF ================= -->
+  <!-- ================= Embedded PDF Report ================= -->
   <section>
     <div class="container">
-      <div class="doc-summary-grid">
-        <div class="doc-pill-card">
-          <div class="doc-num">PAGES 1–4</div>
-          <h3>Abstract &amp; Architecture</h3>
-          <p>Motivation, 6-step workflow, NYC 311 Socrata sync, and security controls.</p>
-        </div>
-        <div class="doc-pill-card">
-          <div class="doc-num">PAGES 4–11</div>
-          <h3>Similar Apps &amp; Diagrams</h3>
-          <p>7 platform comparisons plus Context, DFD, Use Case, and UML sequence diagrams.</p>
-        </div>
-        <div class="doc-pill-card">
-          <div class="doc-num">PAGES 12–15</div>
-          <h3>AI Engine &amp; Benchmarks</h3>
-          <p>5-signal formulas, 10-model ablation study (0.980 F1, 1.000 Top-1), Wilcoxon &amp; McNemar tests.</p>
-        </div>
-        <div class="doc-pill-card">
-          <div class="doc-num">PAGES 15–17</div>
-          <h3>Testing &amp; References</h3>
-          <p>Mobile client flows, FastAPI TestClient verification, future roadmap, and citations.</p>
-        </div>
+      <div class="doc-switcher" role="tablist" aria-label="Select document">
+        <button type="button" class="doc-tab-btn active" role="tab" aria-selected="true" data-doc="final">
+          Final Report
+        </button>
+        <button type="button" class="doc-tab-btn" role="tab" aria-selected="false" data-doc="proposal">
+          Project Proposal
+        </button>
       </div>
 
       <div class="viewer-shell">
         <div class="viewer-toolbar">
           <div>
-            <strong>LostLink_Final_Report.pdf</strong>
+            <strong id="toolbarFileName">LostLink_Final_Report.pdf</strong>
             <span style="color: var(--ink-500); margin-left: 8px;">Sri Varshini Priya Bitla &amp; Keerthi Kapavarapu</span>
           </div>
           <div class="viewer-toolbar-actions">
-            <a href="assets/docs/LostLink_Final_Report.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline-sm">
+            <a id="toolbarOpenBtn" href="assets/docs/LostLink_Final_Report.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline-sm">
               Full Screen PDF ↗
             </a>
-            <a href="assets/docs/LostLink_Final_Report.pdf" download="LostLink_Final_Report.pdf" class="btn-outline-sm">
+            <a id="toolbarDownloadBtn" href="assets/docs/LostLink_Final_Report.pdf" download="LostLink_Final_Report.pdf" class="btn-outline-sm">
               Download ↓
             </a>
           </div>
         </div>
 
         <iframe
+          id="pdfFrame"
           class="pdf-frame"
           src="assets/docs/LostLink_Final_Report.pdf#view=FitH"
-          title="LostLink DTSC-870 Final Project Report PDF"
+          title="LostLink DTSC-870 Document Viewer"
         ></iframe>
       </div>
     </div>
@@ -150,10 +137,57 @@
   </footer>
 
   <script>
+    const DOCS = {
+      final: {
+        badge: 'DTSC-870 Final Project Report · 17 Pages',
+        file: 'assets/docs/LostLink_Final_Report.pdf',
+        name: 'LostLink_Final_Report.pdf'
+      },
+      proposal: {
+        badge: 'DTSC-870 Project Proposal · 12 Pages',
+        file: 'assets/docs/LostLink_Project_Proposal.pdf',
+        name: 'LostLink_Project_Proposal.pdf'
+      }
+    };
+
     const btn = document.getElementById('mobileMenuBtn');
     const links = document.getElementById('navLinks');
     if (btn && links) {
       btn.addEventListener('click', () => links.classList.toggle('open'));
+    }
+
+    const tabs = document.querySelectorAll('.doc-tab-btn');
+    const frame = document.getElementById('pdfFrame');
+    const badge = document.getElementById('docBadge');
+    const fileName = document.getElementById('toolbarFileName');
+    const heroDl = document.getElementById('heroDownloadBtn');
+    const heroOpen = document.getElementById('heroOpenBtn');
+    const tbDl = document.getElementById('toolbarDownloadBtn');
+    const tbOpen = document.getElementById('toolbarOpenBtn');
+
+    function selectDoc(key) {
+      const doc = DOCS[key];
+      if (!doc) return;
+      tabs.forEach((t) => {
+        const isActive = t.dataset.doc === key;
+        t.classList.toggle('active', isActive);
+        t.setAttribute('aria-selected', String(isActive));
+      });
+      badge.textContent = doc.badge;
+      fileName.textContent = doc.name;
+      frame.src = `${doc.file}#view=FitH`;
+      heroDl.href = doc.file;
+      heroDl.download = doc.name;
+      heroOpen.href = doc.file;
+      tbDl.href = doc.file;
+      tbDl.download = doc.name;
+      tbOpen.href = doc.file;
+    }
+
+    tabs.forEach((t) => t.addEventListener('click', () => selectDoc(t.dataset.doc)));
+
+    if (window.location.hash === '#proposal') {
+      selectDoc('proposal');
     }
   </script>
 </body>
