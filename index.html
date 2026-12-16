@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LostLink — AI Lost &amp; Found Matcher</title>
-  <meta name="description" content="LostLink is a multimodal AI lost-and-found mobile app built for DTSC-870 by Keerthi Kapavarapu and Sri Varshini Priya Bitla." />
+  <meta name="description" content="LostLink is a multimodal AI lost-and-found mobile app built for DTSC-870 by Sri Varshini Priya Bitla and Keerthi Kapavarapu." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -15,7 +15,7 @@
   <!-- ================= Navigation ================= -->
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="brand">
+      <a href="index.html" class="brand">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect x="3" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
@@ -30,9 +30,11 @@
         <a href="#screens">App Screens</a>
         <a href="#tech-stack">Tech Stack</a>
         <a href="#team">Contributions</a>
+        <a href="documentation.html">Documentation</a>
+        <a href="presentation.html">Presentation</a>
       </nav>
 
-      <a class="nav-cta" href="https://github.com/keerthik-19/LostLink" target="_blank" rel="noopener noreferrer">
+      <a class="nav-cta" href="https://github.com/varshinibitla/LostLink" target="_blank" rel="noopener noreferrer">
         GitHub Repo
       </a>
 
@@ -50,7 +52,7 @@
   <section class="hero" id="top">
     <div class="container hero-grid">
       <div>
-        <div class="hero-badge">DTSC-870 Capstone Project</div>
+        <div class="hero-badge">DTSC-870 Final Project · Advisor: Dr. Wenjia Li</div>
         <h1>Lost things.<br /><span>Linked people.</span></h1>
         <p class="hero-lead">
           LostLink is a cross-platform mobile app powered by multimodal AI that matches lost and found items using
@@ -61,8 +63,11 @@
           <a href="#screens" class="btn-primary">
             Explore the App <span aria-hidden="true">→</span>
           </a>
-          <a href="#tech-stack" class="btn-secondary">
-            View Tech Stack
+          <a href="documentation.html" class="btn-secondary">
+            Read Report
+          </a>
+          <a href="presentation.html" class="btn-secondary">
+            View Slides
           </a>
         </div>
 
@@ -76,8 +81,8 @@
             <span class="metric-label">Text, Image, GPS, Time &amp; Serial</span>
           </div>
           <div class="metric-chip">
-            <span class="metric-value">42 Live</span>
-            <span class="metric-label">NYC 311 Dataset Records</span>
+            <span class="metric-value">NYC 311</span>
+            <span class="metric-label">Live Open Data &amp; 240-Pair Eval</span>
           </div>
         </div>
       </div>
@@ -104,7 +109,7 @@
         <h2>Smarter urban lost-and-found recovery</h2>
         <p>
           Traditional lost-and-found boards depend on exact keywords and manual searching. LostLink automatically scores
-          and explains potential matches across five real-world signals.
+          and explains potential matches across five real-world signals, pre-populated with geocoded NYC Open Data 311 records.
         </p>
       </div>
 
@@ -160,8 +165,8 @@
         <span class="eyebrow">App Showcase</span>
         <h2>Inside the LostLink mobile experience</h2>
         <p>
-          Key screens captured from our live React Native &amp; Expo build connected to real NYC 311 data. Click any
-          thumbnail or tap the phone to zoom.
+          Key screens captured from our live React Native &amp; Expo build connected to real NYC Open Data 311 records.
+          Click any thumbnail or tap the phone to zoom.
         </p>
       </div>
 
@@ -200,8 +205,8 @@
         <span class="eyebrow">Technology Stack</span>
         <h2>Full-stack mobile &amp; AI architecture</h2>
         <p>
-          Built as a decoupled mobile client, Python REST API, relational database, and dual-mode machine learning
-          pipeline—launched together via a single unified command.
+          Built on open-source tools from mobile client to machine learning model—launched together via a single
+          unified workflow.
         </p>
       </div>
 
@@ -225,7 +230,8 @@
             <span class="tech-pill tech-pill-dark">SQLAlchemy ORM</span>
             <span class="tech-pill tech-pill-dark">SQLite / PostgreSQL-ready</span>
             <span class="tech-pill tech-pill-dark">Argon2 Hashing</span>
-            <span class="tech-pill tech-pill-dark">HS256 JWT Auth</span>
+            <span class="tech-pill tech-pill-dark">OAuth2 + HS256 JWT</span>
+            <span class="tech-pill tech-pill-dark">NYC Open Data Socrata API</span>
           </div>
         </div>
 
@@ -243,11 +249,11 @@
         <div class="stack-card stack-card-dark">
           <h3>Data, Testing &amp; Tooling</h3>
           <div class="tag-cloud">
-            <span class="tech-pill tech-pill-dark">NYC 311 Open Data</span>
+            <span class="tech-pill tech-pill-dark">NYC 311 Open Data (erm2-nwe9)</span>
             <span class="tech-pill tech-pill-dark">240-Report Benchmark</span>
             <span class="tech-pill tech-pill-dark">FastAPI TestClient</span>
-            <span class="tech-pill tech-pill-dark">Docker</span>
-            <span class="tech-pill tech-pill-dark">Unified run.js Launcher</span>
+            <span class="tech-pill tech-pill-dark">SciPy (Wilcoxon / McNemar)</span>
+            <span class="tech-pill tech-pill-dark">GitHub &amp; PyCharm</span>
           </div>
         </div>
       </div>
@@ -258,10 +264,10 @@
   <section id="team">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">DTSC-870 Team</span>
+        <span class="eyebrow">DTSC-870 Team · Fall 2026</span>
         <h2>Contributions</h2>
         <p>
-          Collaborative engineering across mobile UI, backend APIs, multimodal machine learning, and live NYC data integration.
+          Two engineers, one end-to-end system across mobile UI, backend APIs, multimodal AI, and civic data integration.
         </p>
       </div>
 
@@ -271,18 +277,18 @@
             <div class="avatar" aria-hidden="true">KK</div>
             <div>
               <h3>Keerthi Kapavarapu</h3>
-              <div class="member-role">Frontend Architecture, UI/UX &amp; Full-Stack Integration</div>
+              <div class="member-role">Frontend Architecture, UI/UX &amp; App Integration</div>
             </div>
           </div>
           <ul class="contrib-list">
-            <li>Built the cross-platform React Native &amp; Expo app, forest-green design system, and custom item icon UI.</li>
-            <li>Implemented onboarding, mandatory auth &amp; forgot-password flows, NYC Radar Map, Explore feed, 6-step Report Wizard with camera upload, Claims modal, and Profile/Custody screens.</li>
-            <li>Created the unified single-command launcher (<span class="mono">run.js</span>) and connected frontend workflows with backend auth, photo storage, and self-claim protections.</li>
+            <li>Built the cross-platform mobile app in React Native and Expo with the forest-green &amp; lime design system.</li>
+            <li>Implemented Map, Explore, Matches, Auth/Forgot-Password, Claims, Profile, and guided Report Wizard screens.</li>
+            <li>Led UI design, unified launcher integration (<span class="mono">run.js</span>), and end-to-end mobile testing.</li>
           </ul>
           <div class="member-tags">
-            <span class="tech-pill">React Native</span>
+            <span class="tech-pill">React Native &amp; Expo</span>
             <span class="tech-pill">UI/UX System</span>
-            <span class="tech-pill">API Integration</span>
+            <span class="tech-pill">App Testing</span>
           </div>
         </article>
 
@@ -291,20 +297,24 @@
             <div class="avatar" aria-hidden="true">SV</div>
             <div>
               <h3>Sri Varshini Priya Bitla</h3>
-              <div class="member-role">Backend Engineering, Multimodal AI &amp; Dataset Evaluation</div>
+              <div class="member-role">Multimodal Matching Engine, Datasets &amp; Evaluation</div>
             </div>
           </div>
           <ul class="contrib-list">
-            <li>Built the FastAPI &amp; SQLAlchemy REST backend, Argon2/JWT authentication, Docker setup, and automated integration tests.</li>
-            <li>Engineered the 5-signal multimodal matching engine (text, image, spatial/transit corridor, temporal decay, serial suffix) and deployed the trained Random Forest model.</li>
-            <li>Conducted the 10-model ablation study &amp; statistical evaluation, and integrated the live NYC 311 Open Data dataset and device GPS location services.</li>
+            <li>Engineered the 5-signal multimodal matching engine, supervised fusion models, and live Random Forest deployment.</li>
+            <li>Built the leakage-free 240-report benchmark dataset, evaluation pipeline, ablation studies, and statistical tests.</li>
+            <li>Integrated real NYC Open Data 311 civic records (Socrata API + offline snapshot) and device GPS location services.</li>
           </ul>
           <div class="member-tags">
-            <span class="tech-pill">FastAPI &amp; SQL</span>
             <span class="tech-pill">Multimodal AI</span>
-            <span class="tech-pill">NYC 311 &amp; Benchmarks</span>
+            <span class="tech-pill">Benchmarks &amp; Stats</span>
+            <span class="tech-pill">NYC 311 Dataset</span>
           </div>
         </article>
+      </div>
+
+      <div class="joint-note">
+        <strong>Together:</strong> FastAPI backend &amp; SQLAlchemy database, system design &amp; architecture diagrams (Context, DFD, Use Case, UML), final capstone report, and presentation.
       </div>
     </div>
   </section>
@@ -323,16 +333,15 @@
           <span>LostLink</span>
         </div>
         <div class="footer-meta">
-          DTSC-870 Final Project · Keerthi Kapavarapu &amp; Sri Varshini Priya Bitla
+          DTSC-870 Final Project · Advisor: Dr. Wenjia Li · Sri Varshini Priya Bitla &amp; Keerthi Kapavarapu
         </div>
       </div>
 
       <div class="footer-links">
-        <a href="#about">About</a>
-        <a href="#screens">Screens</a>
-        <a href="#tech-stack">Tech Stack</a>
-        <a href="#team">Contributions</a>
-        <a href="https://github.com/keerthik-19/LostLink" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="index.html">Home</a>
+        <a href="documentation.html">Documentation</a>
+        <a href="presentation.html">Presentation</a>
+        <a href="https://github.com/varshinibitla/LostLink" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </footer>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Presentation — LostLink | DTSC-870 Final Slides</title>
+  <meta name="description" content="25-slide DTSC-870 capstone presentation deck for LostLink: AI Lost and Found Matcher." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= Navigation ================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+            <rect x="13" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+          </svg>
+        </span>
+        <span>LostLink</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#screens">App Screens</a>
+        <a href="index.html#tech-stack">Tech Stack</a>
+        <a href="index.html#team">Contributions</a>
+        <a href="documentation.html">Documentation</a>
+        <a href="presentation.html" class="active">Presentation</a>
+      </nav>
+
+      <a class="nav-cta" href="https://github.com/varshinibitla/LostLink" target="_blank" rel="noopener noreferrer">
+        GitHub Repo
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= Page Hero ================= -->
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <div class="hero-badge">DTSC-870 Final Presentation · 25 Slides · Fall 2026</div>
+        <h1>Capstone Presentation</h1>
+        <p>
+          Walk through all 25 slides covering the problem, architecture diagrams, live app features, NYC 311 dataset,
+          ablation results, timeline, and team contributions—or download the full PowerPoint deck.
+        </p>
+      </div>
+
+      <div class="page-actions">
+        <a href="assets/docs/LostLink_Presentation.pptx" download="LostLink_Presentation.pptx" class="btn-primary">
+          Download Slides (.pptx) ↓
+        </a>
+        <a href="documentation.html" class="btn-secondary">
+          View Full Report →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Slide Deck Viewer ================= -->
+  <section>
+    <div class="container">
+      <div class="viewer-shell">
+        <div class="viewer-toolbar">
+          <div>
+            <strong>LostLink_Presentation.pptx</strong>
+            <span style="color: var(--ink-500); margin-left: 8px;">Advisor: Dr. Wenjia Li · Use ← / → arrow keys to navigate</span>
+          </div>
+          <div class="viewer-toolbar-actions">
+            <button type="button" class="btn-outline-sm" id="officeModeBtn" style="display: none;">
+              Live PowerPoint Embed
+            </button>
+            <button type="button" class="btn-outline-sm active" id="deckModeBtn">
+              Interactive Deck
+            </button>
+            <a href="assets/docs/LostLink_Presentation.pptx" download="LostLink_Presentation.pptx" class="btn-outline-sm">
+              Download .pptx ↓
+            </a>
+          </div>
+        </div>
+
+        <!-- Automatic Microsoft Office Online Viewer (shown when deployed over public HTTPS) -->
+        <div id="officeViewerWrap" style="display: none;">
+          <iframe id="officeFrame" class="office-embed-frame" title="LostLink PowerPoint Presentation"></iframe>
+        </div>
+
+        <!-- Built-in 25-Slide Interactive Deck Viewer (works everywhere including localhost & mobile) -->
+        <div id="deckViewerWrap">
+          <div class="slide-stage-wrap">
+            <div class="slide-canvas theme-dark" id="slideCanvas" aria-live="polite"></div>
+          </div>
+
+          <div class="slide-footer-bar">
+            <strong id="slideCurrentLabel">Slide 1: Title &amp; Overview</strong>
+            <div class="slide-nav-group">
+              <button type="button" class="icon-btn" id="prevSlideBtn" aria-label="Previous slide">←</button>
+              <span class="screen-counter" id="slideCounter">1 / 25</span>
+              <button type="button" class="icon-btn" id="nextSlideBtn" aria-label="Next slide">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Footer ================= -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="margin-bottom: 6px;">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+              <rect x="13" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+            </svg>
+          </span>
+          <span>LostLink</span>
+        </div>
+        <div class="footer-meta">
+          DTSC-870 Final Project · Advisor: Dr. Wenjia Li · Sri Varshini Priya Bitla &amp; Keerthi Kapavarapu
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="documentation.html">Documentation</a>
+        <a href="presentation.html">Presentation</a>
+        <a href="https://github.com/varshinibitla/LostLink" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="presentation.js"></script>
+</body>
+</html>

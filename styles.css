@@ -886,3 +886,347 @@ footer {
     padding: 20px;
   }
 }
+
+/* ---------- Subpage Hero (Documentation & Presentation) ---------- */
+.page-hero {
+  background: radial-gradient(circle at 80% 30%, #185A3F 0%, #0D3525 55%, #082016 100%);
+  color: #FFFFFF;
+  padding: 54px 0 58px;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.page-hero-inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.page-hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+
+.page-hero p {
+  margin: 0;
+  max-width: 620px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+}
+
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ---------- Documentation PDF Reader ---------- */
+.doc-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.doc-pill-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.doc-pill-card .doc-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--forest-700);
+  margin-bottom: 4px;
+}
+
+.doc-pill-card h3 {
+  margin: 0 0 4px;
+  font-size: 0.96rem;
+}
+
+.doc-pill-card p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-500);
+}
+
+.viewer-shell {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.viewer-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 20px;
+  background: var(--canvas);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.86rem;
+  color: var(--ink-700);
+}
+
+.viewer-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-outline-sm {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-900);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: all 0.16s ease;
+}
+
+.btn-outline-sm:hover,
+.btn-outline-sm.active {
+  background: var(--forest-800);
+  color: #FFFFFF;
+  border-color: var(--forest-800);
+}
+
+.pdf-frame {
+  width: 100%;
+  height: 820px;
+  border: none;
+  display: block;
+  background: #E9ECE8;
+}
+
+/* ---------- Interactive Presentation Slide Player ---------- */
+.slide-stage-wrap {
+  padding: 24px;
+  background: #E9ECE8;
+}
+
+.slide-canvas {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 18px 44px rgba(8, 32, 22, 0.16);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+
+.slide-canvas.theme-dark {
+  background: radial-gradient(circle at 80% 45%, #124C31 0%, #083420 55%, #062516 100%);
+  color: #FFFFFF;
+}
+
+.slide-canvas.theme-light {
+  background: #EEF1EC;
+  color: #0D291C;
+}
+
+.slide-canvas.theme-image {
+  background: #083420;
+  padding: 0;
+}
+
+.slide-full-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.slide-inner {
+  padding: 40px 52px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.slide-eyebrow {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--forest-700);
+  margin-bottom: 10px;
+}
+
+.theme-dark .slide-eyebrow {
+  color: var(--lime-400);
+}
+
+.slide-title {
+  margin: 0 0 18px;
+  font-size: clamp(1.5rem, 2.8vw, 2.45rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.14;
+}
+
+.slide-body {
+  font-size: clamp(0.88rem, 1.3vw, 1.05rem);
+  line-height: 1.6;
+  max-width: 820px;
+}
+
+.theme-dark .slide-body {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.theme-light .slide-body {
+  color: var(--ink-700);
+}
+
+.slide-bullets {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.slide-bullets li strong {
+  color: var(--forest-800);
+}
+
+.theme-dark .slide-bullets li strong {
+  color: var(--lime-400);
+}
+
+.slide-split {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 32px;
+  align-items: center;
+  height: 100%;
+}
+
+.slide-media-frame {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 100%;
+  overflow: hidden;
+}
+
+.theme-light .slide-media-frame {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+}
+
+.slide-media-frame img {
+  max-height: 390px;
+  width: auto;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.slide-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.slide-trio-item {
+  text-align: center;
+}
+
+.slide-trio-item img {
+  max-height: 290px;
+  margin: 0 auto 10px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+}
+
+.slide-trio-item span {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.slide-footer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.slide-nav-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.office-embed-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 540px;
+  border: none;
+  display: block;
+  background: #101A15;
+}
+
+.joint-note {
+  margin-top: 20px;
+  padding: 16px 22px;
+  border-radius: 14px;
+  background: var(--forest-50);
+  border: 1px solid var(--forest-100);
+  font-size: 0.92rem;
+  color: var(--forest-900);
+}
+
+@media (max-width: 960px) {
+  .doc-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .slide-split {
+    grid-template-columns: 1fr;
+  }
+  .slide-inner {
+    padding: 24px;
+  }
+  .slide-canvas {
+    aspect-ratio: auto;
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 640px) {
+  .doc-summary-grid,
+  .slide-trio {
+    grid-template-columns: 1fr;
+  }
+  .pdf-frame {
+    height: 560px;
+  }
+}
+

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation — LostLink | DTSC-870 Final Report</title>
+  <meta name="description" content="Full DTSC-870 Final Project Report and technical documentation for LostLink: AI Lost and Found Matcher." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= Navigation ================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+            <rect x="13" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+          </svg>
+        </span>
+        <span>LostLink</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#screens">App Screens</a>
+        <a href="index.html#tech-stack">Tech Stack</a>
+        <a href="index.html#team">Contributions</a>
+        <a href="documentation.html" class="active">Documentation</a>
+        <a href="presentation.html">Presentation</a>
+      </nav>
+
+      <a class="nav-cta" href="https://github.com/varshinibitla/LostLink" target="_blank" rel="noopener noreferrer">
+        GitHub Repo
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= Page Hero ================= -->
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <div class="hero-badge">DTSC-870 Final Project Report · 17 Pages</div>
+        <h1>Project Documentation</h1>
+        <p>
+          Complete technical report covering system architecture, NYC Open Data 311 integration, five-signal multimodal
+          matching, competitive analysis, diagrams, ablation benchmarks, and automated testing.
+        </p>
+      </div>
+
+      <div class="page-actions">
+        <a href="assets/docs/LostLink_Final_Report.pdf" download="LostLink_Final_Report.pdf" class="btn-primary">
+          Download PDF ↓
+        </a>
+        <a href="assets/docs/LostLink_Final_Report.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+          Open in New Tab ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Report Overview & Embedded PDF ================= -->
+  <section>
+    <div class="container">
+      <div class="doc-summary-grid">
+        <div class="doc-pill-card">
+          <div class="doc-num">PAGES 1–4</div>
+          <h3>Abstract &amp; Architecture</h3>
+          <p>Motivation, 6-step workflow, NYC 311 Socrata sync, and security controls.</p>
+        </div>
+        <div class="doc-pill-card">
+          <div class="doc-num">PAGES 4–11</div>
+          <h3>Similar Apps &amp; Diagrams</h3>
+          <p>7 platform comparisons plus Context, DFD, Use Case, and UML sequence diagrams.</p>
+        </div>
+        <div class="doc-pill-card">
+          <div class="doc-num">PAGES 12–15</div>
+          <h3>AI Engine &amp; Benchmarks</h3>
+          <p>5-signal formulas, 10-model ablation study (0.980 F1, 1.000 Top-1), Wilcoxon &amp; McNemar tests.</p>
+        </div>
+        <div class="doc-pill-card">
+          <div class="doc-num">PAGES 15–17</div>
+          <h3>Testing &amp; References</h3>
+          <p>Mobile client flows, FastAPI TestClient verification, future roadmap, and citations.</p>
+        </div>
+      </div>
+
+      <div class="viewer-shell">
+        <div class="viewer-toolbar">
+          <div>
+            <strong>LostLink_Final_Report.pdf</strong>
+            <span style="color: var(--ink-500); margin-left: 8px;">Sri Varshini Priya Bitla &amp; Keerthi Kapavarapu</span>
+          </div>
+          <div class="viewer-toolbar-actions">
+            <a href="assets/docs/LostLink_Final_Report.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline-sm">
+              Full Screen PDF ↗
+            </a>
+            <a href="assets/docs/LostLink_Final_Report.pdf" download="LostLink_Final_Report.pdf" class="btn-outline-sm">
+              Download ↓
+            </a>
+          </div>
+        </div>
+
+        <iframe
+          class="pdf-frame"
+          src="assets/docs/LostLink_Final_Report.pdf#view=FitH"
+          title="LostLink DTSC-870 Final Project Report PDF"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Footer ================= -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="margin-bottom: 6px;">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+              <rect x="13" y="9" width="12" height="10" rx="5" stroke="#D4FB52" stroke-width="2.6" />
+            </svg>
+          </span>
+          <span>LostLink</span>
+        </div>
+        <div class="footer-meta">
+          DTSC-870 Final Project · Advisor: Dr. Wenjia Li · Sri Varshini Priya Bitla &amp; Keerthi Kapavarapu
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="documentation.html">Documentation</a>
+        <a href="presentation.html">Presentation</a>
+        <a href="https://github.com/varshinibitla/LostLink" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobileMenuBtn');
+    const links = document.getElementById('navLinks');
+    if (btn && links) {
+      btn.addEventListener('click', () => links.classList.toggle('open'));
+    }
+  </script>
+</body>
+</html>
